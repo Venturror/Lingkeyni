@@ -1,6 +1,6 @@
 # lingkeyni
 
-![lingkeyni](imgur.com image replace me!)
+![lingkeyni](imgur.com/a/fV4WLCF)
 
 An ortholinear, split, all 1u, 6x10 keyboard designed with the RP2040 microcontroller.
 
